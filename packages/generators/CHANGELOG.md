@@ -1,5 +1,17 @@
 # @likec4/generators
 
+## 1.62.1
+
+### Patch Changes
+
+- [#3740](https://github.com/likec4/likec4/pull/3740) [`553240a`](https://github.com/likec4/likec4/commit/553240aa817287e0511012bfadaf54efd42d31eb) Thanks [@barust-a](https://github.com/barust-a)! - Generated LikeC4 DSL is valid for models with tags that have no color: `likec4.toDSL()` printed the color LikeC4 assigned to them, such as `color tomato`, and the output could not be parsed. Relationship kinds keep their title, description, tags, links and `multiple`
+
+- [#3741](https://github.com/likec4/likec4/pull/3741) [`f127b6f`](https://github.com/likec4/likec4/commit/f127b6f3b47c3939ee9ad0f3e7995af742f36a29) Thanks [@barust-a](https://github.com/barust-a)! - Generated LikeC4 DSL keeps more of the views: backward steps of dynamic views (`a <- b` was printed as `b <- a`, and a chain with a step back could not be parsed), `technology` set in a `with` block, and `multiple` of customized relationships
+- Updated dependencies []:
+  - @likec4/core@1.62.1
+  - @likec4/config@1.62.1
+  - @likec4/log@1.62.1
+
 ## 1.62.0
 
 ### Patch Changes

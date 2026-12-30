@@ -1,5 +1,15 @@
 # likec4
 
+## 1.62.1
+
+### Patch Changes
+
+- [#3712](https://github.com/likec4/likec4/pull/3712) [`bf3f190`](https://github.com/likec4/likec4/commit/bf3f19035f43e3408d4982a4a93ad3d07feea133) Thanks [@edeak-jsq](https://github.com/edeak-jsq)! - Fix the React Flow provider error when opening the workspace map in the packaged viewer.
+
+- [#3693](https://github.com/likec4/likec4/pull/3693) [`83ca74d`](https://github.com/likec4/likec4/commit/83ca74d9fc52319934fb606f6275f6471bb28afd) Thanks [@davydkov](https://github.com/davydkov)! - The project selector, the Export menu and the theme toggle in the app header follow the LikeC4 design system: menu rows use the same 13px control text as the rest of the app, the current project is marked as the selected row, search matches use the highlight color of the theme, and the header buttons share one button style in light and dark themes.
+- Updated dependencies []:
+  - @likec4/log@1.62.1
+
 ## 1.62.0
 
 ### Patch Changes

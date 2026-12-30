@@ -1,5 +1,19 @@
 # @likec4/playground
 
+## 1.62.1
+
+### Patch Changes
+
+- Updated dependencies [[`3a07034`](https://github.com/likec4/likec4/commit/3a07034c3d6c0d536865b8d28b4d6f67548b9838), [`140b8b6`](https://github.com/likec4/likec4/commit/140b8b689466016f7159e6219c511fdcf734db5b), [`4923419`](https://github.com/likec4/likec4/commit/49234196507c8876f52121821534c6a6ed4da343), [`84fc319`](https://github.com/likec4/likec4/commit/84fc319fee926318d901848c16a943aed0a0eaee), [`39d6023`](https://github.com/likec4/likec4/commit/39d6023676c45ad1ca45be2eaf0b3b3d292da8c7), [`084c08e`](https://github.com/likec4/likec4/commit/084c08e19ab6256fad46a4d13890b86b56ddddf9), [`553240a`](https://github.com/likec4/likec4/commit/553240aa817287e0511012bfadaf54efd42d31eb), [`f127b6f`](https://github.com/likec4/likec4/commit/f127b6f3b47c3939ee9ad0f3e7995af742f36a29), [`58e889b`](https://github.com/likec4/likec4/commit/58e889b870000de94665f60cc35c3412a456b557), [`bf3f190`](https://github.com/likec4/likec4/commit/bf3f19035f43e3408d4982a4a93ad3d07feea133), [`cb4e797`](https://github.com/likec4/likec4/commit/cb4e797a47bcae5709a32c09fdc6771236976933), [`cc37c37`](https://github.com/likec4/likec4/commit/cc37c376863a22c431b079a7b7d10fde53cd2f22)]:
+  - @likec4/language-server@1.62.1
+  - @likec4/diagram@1.62.1
+  - @likec4/generators@1.62.1
+  - @likec4/style-preset@1.62.1
+  - @likec4/styles@1.62.1
+  - @likec4/core@1.62.1
+  - @likec4/log@1.62.1
+  - @likec4/tsconfig@1.62.1
+
 ## 1.62.0
 
 ### Patch Changes
